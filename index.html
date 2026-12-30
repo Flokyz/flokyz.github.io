@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quarter Turn: a rhythm game made of paper</title>
+<meta name="description" content="Tap a paper cube to the beat while the whole map spins under you. A rhythm game for Android by FLZ Games.">
+<meta property="og:title" content="Quarter Turn">
+<meta property="og:description" content="Tap a paper cube to the beat while the whole map spins under you.">
+<meta property="og:image" content="trailer.jpg">
+<link rel="icon" href="icon.png">
+<style>
+:root{--night:#16303a;--deep:#10232b;--paper:#f3e6cf;--ink:#1f2a33;--red:#e8584f;--sun:#f2ae49;--sea:#5fa3a3;--plum:#8a6bb0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--paper);font:18px/1.6 ui-rounded,"SF Pro Rounded","Segoe UI",system-ui,sans-serif}
+main,footer{max-width:1080px;margin:0 auto;padding:0 20px}
+a{color:var(--sun)}
+a:focus-visible,video:focus-visible,ul:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+h1{margin:0;padding:44px 0 6px;text-align:center;font-size:clamp(38px,9.6vw,96px);line-height:1.12}
+h1 span{display:inline-block;white-space:nowrap;margin:0 .16em}
+h1 b{display:inline-block;width:1.08em;height:1.08em;line-height:1.06em;font-weight:900;font-size:.88em;text-align:center;box-shadow:.03em .08em 0 rgba(0,0,0,.35);outline:2px dashed rgba(31,42,51,.28);outline-offset:-.12em}
+h1 b:nth-child(odd){transform:rotate(-4deg) translateY(.03em)}
+h1 b:nth-child(even){transform:rotate(3.5deg) translateY(-.03em)}
+.c0{background:var(--paper);color:var(--ink)}.c1{background:var(--red);color:#fff}.c2{background:var(--sun);color:var(--ink)}.c3{background:var(--sea);color:var(--ink)}.c4{background:var(--plum);color:#fff}
+.say{text-align:center;font-size:clamp(20px,3vw,27px);line-height:1.4;max-width:24em;margin:14px auto 30px;text-wrap:balance}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:22px;border:10px solid var(--paper);background:var(--deep);box-shadow:0 14px 0 rgba(0,0,0,.28)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:34px;margin:60px 0}
+.facts h2{margin:0 0 6px;font-size:24px;color:var(--sun)}
+.facts p{margin:0}
+.pics{list-style:none;display:flex;gap:18px;margin:0;padding:6px 20px 26px;overflow-x:auto;scroll-snap-type:x proximity}
+.pics li{flex:0 0 auto;scroll-snap-align:center}
+.pics img{display:block;width:min(62vw,270px);height:auto;border-radius:16px}
+.for{max-width:40em;margin:46px auto 64px}
+.for h2{margin:0 0 8px;font-size:26px}
+footer{padding-top:26px;padding-bottom:44px;border-top:2px dashed rgba(243,230,207,.35);display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+</style>
+</head>
+<body>
+<main>
+<h1 aria-label="Quarter Turn"><span aria-hidden="true"><b class="c2">Q</b><b class="c4">U</b><b class="c1">A</b><b class="c3">R</b><b class="c1">T</b><b class="c3">E</b><b class="c0">R</b></span> <span aria-hidden="true"><b class="c2">T</b><b class="c4">U</b><b class="c2">R</b><b class="c4">N</b></span></h1>
+<p class="say">Tap a paper cube to the beat while the whole map spins under you. Free, and coming to Android.</p>
+<video controls preload="metadata" poster="trailer.jpg" aria-label="Trailer: 34 seconds of the game with music, nobody speaks"><source src="trailer.mp4" type="video/mp4"></video>
+<section class="facts">
+<div><h2>One thumb</h2><p>Every note of the song is a tile. Tap when the white line reaches the next one. That is all you have to know.</p></div>
+<div><h2>Then the map turns</h2><p>Or flips, or hides, or speeds up. 57 levels in 20 places made of paper, each with its own song.</p></div>
+<div><h2>Free, no forced ads</h2><p>You can watch one to keep going or to get a present. Only if you want to. It also plays without internet.</p></div>
+</section>
+</main>
+<ul class="pics" tabindex="0" aria-label="Pictures from the game">
+<li><img src="picture-1.jpg" width="540" height="960" loading="lazy" alt="The cube in a castle, 82 taps in a row"></li>
+<li><img src="picture-2.jpg" width="540" height="960" loading="lazy" alt="An arcade where the path turns"></li>
+<li><img src="picture-3.jpg" width="540" height="960" loading="lazy" alt="The big block at the end bursts into pieces"></li>
+<li><img src="picture-4.jpg" width="540" height="960" loading="lazy" alt="The deep sea with fish and jellyfish"></li>
+<li><img src="picture-5.jpg" width="540" height="960" loading="lazy" alt="A pirate cube on a stormy sea"></li>
+<li><img src="picture-6.jpg" width="540" height="960" loading="lazy" alt="Choosing a hat for the cube"></li>
+<li><img src="picture-7.jpg" width="540" height="960" loading="lazy" alt="The map in the jungle with the level Monkey Business"></li>
+<li><img src="picture-8.jpg" width="540" height="960" loading="lazy" alt="A town full of lanterns at night"></li>
+</ul>
+<main>
+<section class="for">
+<h2>For many kinds of players</h2>
+<p>Every beat can be seen and heard, and blocks have signs and not only colors. Under Settings, Access there are easier taps, a clearer view, calm effects without shaking and flashes, and no fail.</p>
+</section>
+</main>
+<footer><span>Quarter Turn by FLZ Games</span><a href="privacy.html">Privacy policy</a></footer>
+</body>
+</html>
